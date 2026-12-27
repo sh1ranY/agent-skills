@@ -1,4 +1,4 @@
-![Agent Skills · 智能体技能集](assets/cover.png)
+![Agent Skills: five portable workflows for coding agents](assets/cover.jpg)
 
 [中文说明](README.zh-CN.md)  ·  [Download the collection](https://github.com/sh1ranY/agent-skills/archive/refs/heads/main.zip)
 
@@ -35,6 +35,6 @@ The browser audit needs Node.js, `playwright-core` and Chrome. The video helpers
 
 ## Related skills and influences
 
-The [learner model](https://github.com/sh1ranY/learner-modeling-lab/tree/main/yincai-learner) and [STEM Study Vault](https://github.com/sh1ranY/stem-study-vault/tree/main/skills/stem-study-vault) stay with their tested examples and applications.
+The [learner model](https://github.com/sh1ranY/learner-modeling-lab/tree/main/yincai-learner) and [STEM Study Vault](https://github.com/sh1ranY/stem-study-vault/tree/obsidian-skill/skills/stem-study-vault) stay with their tested examples and applications.
 
 The research workflow adapts ideas from [Khazix’s multi-model article](https://www.woshipm.com/ai/6498266.html) and [Orca](https://github.com/stablyai/orca). The video workflow was informed by [Muzi’s editing checklist](https://github.com/TianyiDataScience/muzi-ai-jianji-bikeng-qingdan). These are references. No third-party tool bundle, personal archive or example conversation is shipped.

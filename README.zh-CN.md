@@ -1,4 +1,4 @@
-![Agent Skills · 智能体技能集](assets/cover.png)
+![智能体技能集：五套可移植的工作流](assets/cover.jpg)
 
 [English](README.md)  ·  [下载合集](https://github.com/sh1ranY/agent-skills/archive/refs/heads/main.zip)
 
@@ -26,4 +26,4 @@
 
 这些检查只覆盖列出的场景。OCR 可能混淆说话人，转写仍需回听。两个纯文字工作流未评估对研究结论的影响。视频环境见[工具说明](skills/video-diary/references/tools.md)。聊天识别工具仅处理选定图片，未附真实聊天、自动截屏或消息发送功能。
 
-[学习证据与路径](https://github.com/sh1ranY/learner-modeling-lab/tree/main/yincai-learner)和 [STEM Study Vault](https://github.com/sh1ranY/stem-study-vault/tree/main/skills/stem-study-vault)随各自项目维护。科研与剪辑工作流的参考来源列在[英文页](README.md)。
+[学习证据与路径](https://github.com/sh1ranY/learner-modeling-lab/tree/main/yincai-learner)和 [STEM Study Vault](https://github.com/sh1ranY/stem-study-vault/tree/obsidian-skill/skills/stem-study-vault)随各自项目维护。科研与剪辑工作流的参考来源列在[英文页](README.md)。
