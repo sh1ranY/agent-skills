@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chat Draft Review"
+  short_description: "Review selected messages and prepare a careful reply"
+  default_prompt: "Use $chat-draft-review to summarise this supplied excerpt and draft a reply without sending anything."

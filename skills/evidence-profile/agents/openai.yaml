@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evidence Profile"
+  short_description: "Ground portfolio and project claims in verifiable evidence"
+  default_prompt: "Use $evidence-profile to check this project summary and distinguish the simulation from hardware evidence."

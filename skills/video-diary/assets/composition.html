@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=@WIDTH@,height=@HEIGHT@">
+<title>Video Diary</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+  :root{--paper:#fffdf8;--gold:#ffda62;--ink:#181d22}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body,#diary{width:@WIDTH@px;height:@HEIGHT@px;overflow:hidden}
+  #diary{position:relative;background:#111418;color:var(--paper);font-family:"PingFang SC","Heiti SC",sans-serif}
+  #picture{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+  .line{position:absolute;top:auto;height:auto;left:6%;width:88%;bottom:9.8%;text-align:center;z-index:4;line-height:1.24;
+    text-shadow:0 .045em .08em #000b,0 .025em .18em #0008}
+  .line.top{top:8%;bottom:auto}
+  .line.upper{top:23%;bottom:auto}
+  .zh,.en{display:block;paint-order:stroke fill;line-break:strict;word-break:normal;text-wrap:balance}
+  .zh{font-weight:650;font-size:@ZH@px;-webkit-text-stroke:.092em #121519}
+  .en{margin-top:.16em;font:550 @EN@px/1.18 "Helvetica Neue",Arial,sans-serif;-webkit-text-stroke:.105em #121519}
+  .hit{color:var(--gold)}
+  .note{position:absolute;height:auto;z-index:3;left:6%;top:9%;width:max-content;max-width:70%;
+    padding:.23em .45em .24em .34em;background:rgba(15,21,25,.88);
+    border-left:.075em solid var(--gold);font-size:@BIG@px;line-height:1.04}
+  .note.right{right:6%;left:auto}
+  .key{display:block;font-weight:750;letter-spacing:-.028em;color:var(--gold)}
+  .sub{display:block;margin:.28em 0 .08em;font-size:.47em;font-weight:600;letter-spacing:.07em;line-height:1.22}
+  .portrait .line{left:12%;width:59%;bottom:36%}
+  .portrait .line.top,.portrait .line.upper{top:16%;bottom:auto;width:68%}
+  .portrait .line.upper{top:28%}
+  .portrait .note{top:16%;left:12%}
+  .portrait .note.right{right:19%;left:auto}
+</style>
+</head>
+<body>
+<main id="diary" class="@SHAPE@" data-composition-id="diary" data-start="0" data-duration="@LEN@" data-width="@WIDTH@" data-height="@HEIGHT@" data-fps="@FPS@">
+  <video id="picture" class="clip" data-start="0" data-duration="@LEN@" data-track-index="0" src="assets/picture.mp4" playsinline muted></video>
+@SOUND@
+@TEXT@
+</main>
+<script>
+  window.__timelines = window.__timelines || {};
+  const edit = gsap.timeline({paused:true});
+  @TIMELINE@
+  window.__timelines["diary"] = edit;
+</script>
+</body>
+</html>

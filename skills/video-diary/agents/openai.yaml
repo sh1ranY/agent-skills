@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Diary"
+  short_description: "Select footage and check cuts, captions and audio"
+  default_prompt: "Use $video-diary to shortlist three moments with timecodes and flag any privacy or audio issues."

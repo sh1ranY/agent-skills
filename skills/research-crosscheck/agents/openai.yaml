@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Cross-check"
+  short_description: "Track research claims, objections and decisive tests"
+  default_prompt: "Use $research-crosscheck to compare these two explanations and identify the smallest test that would separate them."

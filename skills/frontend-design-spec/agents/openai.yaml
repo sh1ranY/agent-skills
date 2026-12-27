@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend Design Spec"
+  short_description: "Review responsive layouts using rendered evidence"
+  default_prompt: "Use $frontend-design-spec to inspect the preview at mobile and desktop widths and report the three most consequential findings."
