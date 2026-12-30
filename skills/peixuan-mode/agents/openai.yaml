@@ -1,0 +1,4 @@
+interface:
+  display_name: "Peixuan Mode"
+  short_description: "Resume work, track decisions and verify the delivered result"
+  default_prompt: "Use $peixuan-mode to continue this task from the last verified result and check the final deliverable."
