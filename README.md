@@ -1,10 +1,20 @@
-![Agent Skills: five portable workflows for coding agents](assets/cover.jpg)
+![Five project workflows in the Agent Skills collection](assets/cover.jpg)
 
 [中文说明](README.zh-CN.md)  ·  [Download the collection](https://github.com/sh1ranY/agent-skills/archive/refs/heads/main.zip)
 
 # Agent skills
 
-Five portable workflows from my interface, video, research and writing projects. Each folder has an entry point, an example prompt and the supporting files it needs. Start with one skill.
+One coordination skill and five project workflows. Each folder is self-contained. Pick the one that fits the task.
+
+## Peixuan Mode
+
+[Peixuan Mode](skills/peixuan-mode/SKILL.md) helps an agent resume verified work, keep a decision log and test the actual result. Its [15 checklists](skills/peixuan-mode/references/workflows.md) cover tasks such as debugging, research, teaching and pull requests. It works without the other five skills.
+
+> Use `$peixuan-mode` to resume a failed write. The last run checked rejection before saving. Simulate a lost response after saving and verify the retry. Keep the work local.
+
+The [optional Python helper](skills/peixuan-mode/references/tracking.md) runs on macOS and Linux. The skill inherits your permissions and changes no global settings.
+
+## Project workflows
 
 | Skill | Try asking | Included |
 | --- | --- | --- |
@@ -28,7 +38,8 @@ The browser audit needs Node.js, `playwright-core` and Chrome. The video helpers
 
 ## Checks and limits
 
-- All five skill descriptors passed structural validation. A synthetic page exposed a narrow-screen overflow, low contrast and a small control at the expected viewport.
+- All six skill descriptors passed structural validation. The [Peixuan Mode self-test](skills/peixuan-mode/scripts/selftest.py) checks checklist rendering, private storage, resuming a run and recording concurrent updates.
+- A synthetic page exposed a narrow-screen overflow, low contrast and a small control at the expected viewport.
 - The [media self-test](skills/video-diary/scripts/selftest.py) detected six planted faults, rejected four invalid plans and rendered a two-second, 60-frame draft. One synthetic spoken sentence was transcribed locally. These fixtures cannot estimate performance on a film or a language corpus.
 - Seven copy-comparison cases passed. Apple Vision read a synthetic three-line image. OCR can merge speakers or miss punctuation. No chat application, screen capture service or live messaging is included.
 - The two text workflows include worked examples. Their effect on reviewer accuracy has not been evaluated.
@@ -36,5 +47,7 @@ The browser audit needs Node.js, `playwright-core` and Chrome. The video helpers
 ## Related skills and influences
 
 The [learner model](https://github.com/sh1ranY/learner-modeling-lab/tree/main/yincai-learner) and [STEM Study Vault](https://github.com/sh1ranY/stem-study-vault/tree/obsidian-skill/skills/stem-study-vault) stay with their tested examples and applications.
+
+Peixuan Mode adapts the workflows and writing checklist in [Lauren Tan’s pstack](https://github.com/cursor/plugins/tree/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb/pstack). The folder includes the [upstream MIT notice](skills/peixuan-mode/references/pstack-license.txt).
 
 The research workflow adapts ideas from [Khazix’s multi-model article](https://www.woshipm.com/ai/6498266.html) and [Orca](https://github.com/stablyai/orca). The video workflow was informed by [Muzi’s editing checklist](https://github.com/TianyiDataScience/muzi-ai-jianji-bikeng-qingdan). These are references. No third-party tool bundle, personal archive or example conversation is shipped.
